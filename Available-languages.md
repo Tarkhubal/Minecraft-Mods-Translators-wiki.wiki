@@ -32,3 +32,11 @@
 * Turkish (Turkey) `tr_tr`
 * Chinese (S) `zh_cn`
 * Chinese (T) `zh_tw`
+
+***
+
+### [Air Hop [Fabric]](https://www.curseforge.com/minecraft/mc-mods/air-hop-fabric)
+* German (Germany) `de_de`
+* English (United States) `en_us`
+* French (France) `fr_fr`
+* Italian (Italy) `it_it`
