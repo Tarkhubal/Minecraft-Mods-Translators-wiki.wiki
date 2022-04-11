@@ -5,7 +5,7 @@
 ### [Air Hop [Fabric]](https://www.curseforge.com/minecraft/mc-mods/air-hop-fabric)
 * German (Germany) `de_de`
 * English (United States) `en_us`
-* French (France) `fr_fr`
+* French (France) `fr_fr` *
 * Italian (Italy) `it_it`
 
 ***
@@ -14,7 +14,7 @@
 * German (Germany) `de_de`
 * English (United States) `en_us`
 * Spanish (Mexico) `es_mx`
-* French (France) `fr_fr`
+* French (France) `fr_fr` *
 * Indonesian (Indonesia) `id_id`
 * Korean (Korea) `ko_kr`
 * Polish (Poland) `pl_pl`
@@ -27,7 +27,7 @@
 ***
 
 ### [Chipped](https://www.curseforge.com/minecraft/mc-mods/chipped)
-* French (France) `fr_fr`
+* French (France) `fr_fr` *
 * English (United States) `en_us`
 * Russian (Russia) `ru_ru`
 * Chinese (S) `zh_cn`
@@ -36,7 +36,9 @@
 
 ### [Easy Emerald Tools & More [FABRIC]](https://www.curseforge.com/minecraft/mc-mods/simple-emerald-tools-fabric)
 * English (United States) `en_us`
-* French (France) `fr_fr`
+* French (France) `fr_fr` *
 * Spanish (Spain) `es_es`
 * Spanish (Mexico) `es_mx`
 * Portuguese (Brazil) `pt_br`
+
+###### * Traducted by the Community
