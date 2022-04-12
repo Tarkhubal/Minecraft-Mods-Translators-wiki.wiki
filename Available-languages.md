@@ -10,6 +10,23 @@
 
 ***
 
+### [BetterF3](https://www.curseforge.com/minecraft/mc-mods/betterf3)
+* German (Germany) `de_de`
+* English (United States) `en_us`
+* Spanish (Spain) `es_es`
+* Finnish (Finland) `fi_fi`
+* French (France) `fr_fr` *
+* Japanese (Japan) `ja_jp`
+* Korean (Korea) `ko_kr`
+* Polish (Poland) `pl_pl`
+* Portuguese (Brazil) `pt_br`
+* Russian (Russia) `ru_ru`
+* Ukrainian (Ukraine) `uk_ua`
+* Chinese (S) `zh_cn`
+* Chinese (T) `zh_tw`
+
+***
+
 ### [Bookshelf](https://www.curseforge.com/minecraft/mc-mods/bookshelf)
 * German (Germany) `de_de`
 * English (United States) `en_us`
@@ -30,6 +47,21 @@
 * French (France) `fr_fr` *
 * English (United States) `en_us`
 * Russian (Russia) `ru_ru`
+* Chinese (S) `zh_cn`
+
+***
+
+### [Croptopia](https://www.curseforge.com/minecraft/mc-mods/croptopia-fabric)
+* German (Germany) `de_de`
+* English (Britain) `en_gb`
+* English (United States) `en_us`
+* Spanish (Spain) `es_es`
+* French (France) `fr_fr` *
+* Italian (Italy) `it_it`
+* Korean (Korea) `ko_kr`
+* Polish (Poland) `pl_pl`
+* Russian (Russia) `ru_ru`
+* Ukrainian (Ukraine) `uk_ua`
 * Chinese (S) `zh_cn`
 
 ***
