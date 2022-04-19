@@ -12,4 +12,4 @@ We lack translators, so, at the moment, mods are only translated into French.
 
 ## How to help translating
 
-If you want to help us, juste click [here](https://bit.ly/crwd-mods), create un account, and start translating ! A language is not in the Crowdin ? Start a new [discussion](https://crowdin.com/project/better-of-fabric/discussions), with in the topic name the language in which you want to translate.
+If you want to help us, juste click [here](https://discord.gg/nhZUW7rjrX), create un account, and start translating ! A language is not in the Crowdin ? Start a new [discussion](https://crowdin.com/project/better-of-fabric/discussions), with in the topic name the language in which you want to translate.
