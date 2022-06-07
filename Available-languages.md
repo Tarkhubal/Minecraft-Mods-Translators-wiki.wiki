@@ -73,4 +73,6 @@
 * Spanish (Mexico) `es_mx`
 * Portuguese (Brazil) `pt_br`
 
-###### * Traducted by the Community
+***
+
+_* Traducted by the Community_
