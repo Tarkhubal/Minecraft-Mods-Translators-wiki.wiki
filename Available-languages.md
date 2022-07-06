@@ -10,6 +10,19 @@
 
 ***
 
+### [BetterEnd](https://www.curseforge.com/minecraft/mc-mods/betterend)
+* German (Germany) `de_de`
+* English (United Kingdom) `en_gb`
+* English (United States) `en_us`
+* Spanish (Spain) `es_es`
+* French (France) `fr_fr` *
+* Korean (Korea) `ko_kr`
+* Portuguese (Brazil) `pt_br`
+* Russian (Russia) `ru_ru`
+* Chinese (S) `zh_cn`
+
+***
+
 ### [BetterF3](https://www.curseforge.com/minecraft/mc-mods/betterf3)
 * German (Germany) `de_de`
 * English (United States) `en_us`
@@ -72,6 +85,25 @@
 * Spanish (Spain) `es_es`
 * Spanish (Mexico) `es_mx`
 * Portuguese (Brazil) `pt_br`
+
+***
+
+### [Eden Ring](https://www.curseforge.com/minecraft/mc-mods/eden-ring)
+* English (United States) `en_us`
+* French (France) `fr_fr` *
+* Dutch (Netherlands) `nl_nl` *
+* Korean (Korea) `ko_kr`
+* Russian (Russia) `ru_ru`
+* Ukrainian (Ukraine) `uk_ua`
+* Chinese (Simplified) `zh_cn`
+* Chinese (Traditional) `zh_tw` *
+
+### `.\Book`
+
+* English (United States) `en_us`
+* Korean (Korea) `ko_kr`
+* Russian (Russia) `ru_ru`
+* Ukrainian (Ukraine) `uk_ua`
 
 ***
 
