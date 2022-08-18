@@ -20,6 +20,7 @@
 * Portuguese (Brazil) `pt_br`
 * Russian (Russia) `ru_ru`
 * Chinese (S) `zh_cn`
+* Dutch (Netherland) `nl_nl` __[Not complete]__ *
 
 ***
 
