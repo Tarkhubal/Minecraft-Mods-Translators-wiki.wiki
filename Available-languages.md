@@ -24,6 +24,15 @@
 
 ***
 
+### [BetterEnd (Forge)](https://www.curseforge.com/minecraft/mc-mods/betterend-forge-port)
+* English (United States) `en_us`
+* Korean (Korea) `ko_kr`
+* Portuguese (Brazil) `pt_br`
+* Russian (Russia) `ru_ru`
+* Chinese (S) `zh_cn`
+
+***
+
 ### [BetterF3](https://www.curseforge.com/minecraft/mc-mods/betterf3)
 * German (Germany) `de_de`
 * English (United States) `en_us`
