@@ -117,4 +117,43 @@
 
 ***
 
+### [Galacticraft](https://www.curseforge.com/minecraft/mc-mods/galacticraft-legacy)
+* English (United States) `en_us`
+* French (France) `fr_fr` *
+* Spanish (Spain) `es_es`
+* Spanish (Mexico) `es_mx`
+* Portuguese (Brazil) `pt_br`
+* Czech (Czech Republic) `cs_cz`
+* Welsh (United Kingdom) `cy_gb`
+* German (Germany) `de_de`
+* English (United Kingdom) `en_gb`
+* Finnish (Finland) `fi_fi`
+* French (Canada) `fr_ca`
+* Croatian (Croatia) `hr_hr`
+* Hungarian (Hungary) `hu_hu`
+* Italian (Italy) `it_it`
+* Japanese (Japan) `ja_jp`
+* Korean (Korea) `ko_kr`
+* Dutch (Netherlands) `nl_nl`
+* Polish (Poland) `pl_pl`
+* Portuguese (Portugal) `pt_pt`
+* Russian (Russia) `ru_ru`
+* Swedish (Sweden) `sv_se`
+* Thai (Thailand) `th_th`
+* Turkish (Turkey) `tr_tr`
+* Ukrainian (Ukraine) `uk_ua`
+* Chinese (Simplified) `zh_cn`
+* Chinese (Traditional) `zh_tw`
+
+***
+
+### [Valkyrien Skies (Forge/Fabric)](https://www.curseforge.com/minecraft/mc-mods/valkyrien-skies)
+
+* Pirate English `en_pt`
+* English (United States) `en_us`
+* French (France) `fr_fr` *
+* Chinese (Simplified) `zh_cn`
+
+***
+
 _* Traducted by the Community_
