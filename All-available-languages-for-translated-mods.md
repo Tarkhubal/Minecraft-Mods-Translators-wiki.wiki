@@ -1,7 +1,3 @@
-# All available languages for translated mods
-
-***
-
 ### [Air Hop [Fabric]](https://www.curseforge.com/minecraft/mc-mods/air-hop-fabric)
 * German (Germany) `de_de`
 * English (United States) `en_us`
