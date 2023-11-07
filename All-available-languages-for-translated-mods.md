@@ -152,4 +152,4 @@
 
 ***
 
-_* Traducted by the Community_
+_* Translated by the Community_
